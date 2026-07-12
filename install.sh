@@ -13,7 +13,7 @@ else
   echo "LANJUT KE INSTALASI APP"
 fi
 
-sudo apt install -y nano build-essential guvcview shotcut tmux htop php
+sudo apt install -y nano build-essential guvcview shotcut tmux htop php curl 
 
 chmod +x ./nodeInstall.sh
 sh ./nodeInstall.sh
